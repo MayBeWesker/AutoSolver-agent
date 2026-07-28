@@ -1,4 +1,4 @@
-# meituan_agent
+# AutoSolver-agent
 
 这是一个基于大模型工具调用的调度求解 Agent 项目。
 
